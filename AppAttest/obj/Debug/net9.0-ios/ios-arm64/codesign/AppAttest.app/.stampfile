@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign 2C1AFAAD0BDC4BD2FB66CF5E6304E3880F004B51 --entitlements /Users/oybekjumaniyozov/RiderProjects/AppAttest/AppAttest/obj/Debug/net9.0-ios/ios-arm64/Entitlements.xcent /Users/oybekjumaniyozov/RiderProjects/AppAttest/AppAttest/bin/Debug/net9.0-ios/ios-arm64/AppAttest.app

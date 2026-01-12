@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - /Users/oybekjumaniyozov/RiderProjects/AppAttest/AppAttest/bin/Debug/net9.0-ios/iossimulator-arm64/AppAttest.app/libSystem.Native.dylib
